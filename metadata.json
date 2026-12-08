@@ -1,0 +1,6 @@
+{
+  "name": "INCLUSIVELEARN Smart Glove 3D",
+  "description": "Interactive 3D hardware prototype model of a wearable Indian Sign Language (ISL) translation smart glove with flex sensors, ESP32 controller, battery, and audio module.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
